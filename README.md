@@ -32,7 +32,7 @@ Na visão geral abaixo você encontrará minha experiência de trabalho mais rec
 
 
 [<img align="left" height="94px" width="94px" alt="Warpnet" src="https://media.licdn.com/dms/image/C4D0BAQEF2lcW0hGYmA/company-logo_200_200/0/1661295196655?e=2147483647&v=beta&t=z1K6pD2WYdU09xATfs0W56MWpwej0IHSeTouJGdCW4o" />](https://www.mkom.com.br/)
-Analista Jr - QA \
+Developer Back-End \
 [**MKOM**](https://mkom.com.br/) • Contract \
 Linguagens & Tecnologias: `JavaScript`, `React`, `TypeScript`,  `Cypress`\
 
